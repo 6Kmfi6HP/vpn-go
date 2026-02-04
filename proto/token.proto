@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+package startvpn;
+
+option go_package = "github.com/startvpn/vpn-go/internal/protocol/pb";
+
+// Token represents authentication token for VPN connection
+// Note: "crateTime" typo is INTENTIONAL - must match Java implementation
+message Token {
+    string username = 1;        // User identifier
+    bytes key = 2;              // RSA private key (PKCS8 DER format)
+    int64 crateTime = 3;        // Creation time (milliseconds) - typo intentional
+    int32 userType = 4;         // User type
+    int64 tokenValid = 5;       // Token expiration (milliseconds since epoch)
+    int32 vipType = 6;          // VIP type
+    int64 vipValidTime = 7;     // VIP expiration (milliseconds since epoch)
+}

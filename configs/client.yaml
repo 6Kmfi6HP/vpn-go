@@ -1,0 +1,5 @@
+server: "localhost:45777"
+local: ":1080"
+token_path: "./token.bin"
+public_key_path: "./server_pub.pem"
+crypto_type: 1

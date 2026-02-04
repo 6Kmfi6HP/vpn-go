@@ -1,0 +1,48 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+/bin/
+/dist/
+
+# Test binary
+*.test
+
+# Output of go coverage tool
+*.out
+*.prof
+
+# Dependency directories
+/vendor/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+/build/
+
+# Sensitive files
+*.pem
+*.key
+*.der
+*.bin
+!configs/*.yaml
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+
+# Protoc tools (download separately)
+protoc.zip
+/include/
